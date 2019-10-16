@@ -1,1 +1,1 @@
-Documentation can be found at [baileylab.ucdavis.edu](baileylab.ucdavis.edu)
+Documentation can be found at [baileylab.ucdavis.edu/software/helios](baileylab.ucdavis.edu/software/helios)
